@@ -10,7 +10,7 @@
 
 ### Summary
 
-This program is a COBOT based reporting designed to analyze and summarize
+This program is a COBOL based reporting designed to analyze and summarize
 yearly sales performances across multiple tiers.
 --------------
 
